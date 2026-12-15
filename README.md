@@ -1,6 +1,6 @@
-# VW-200 Emulator for M5Stack Tab5
+# VW-200 Pseudo-Emulator for M5Stack Tab5
 
-An emulator for the IBM ChipCard VW-200 (1990s PDA) that runs on the
+A pseudo-emulator for the IBM ChipCard VW-200 (1990s PDA) that runs on the
 M5Stack Tab5. It loads user programs in `.psa` format (Motorola
 S-record) from the TF card and runs them on a from-scratch S1C88 CPU
 core with a high-level reimplementation of the VW-200 system API.
