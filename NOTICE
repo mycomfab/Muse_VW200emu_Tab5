@@ -1,0 +1,43 @@
+VW-200 Emulator for M5Stack Tab5 — third-party notices
+=======================================================
+
+What this package contains
+--------------------------
+- An original, from-scratch emulator: S1C88 CPU core (s1c88.h/.cpp,
+  optable.h), VW-200 machine emulation with a high-level (HLE)
+  reimplementation of the system API behaviour (vw200.h/.cpp),
+  a .psa (Motorola S-record) loader (psa_loader.h), and the Tab5
+  front-end (vw200emu_tab5.ino). MIT License; see LICENSE.
+
+- fontrom.h: a SUBSTITUTE font ROM image. The glyphs were rendered
+  from Noto Sans CJK and packed into the VW-200 font ROM layout.
+  Noto Sans CJK is licensed under the SIL Open Font License 1.1
+  (https://openfontlicense.org/). The font is not sold by itself;
+  this notice is the required attribution. The glyphs are NOT IBM's
+  original font ROM data, and their shapes differ from the real
+  VW-200 font.
+
+What this package does NOT contain
+----------------------------------
+- No IBM ROM, BIOS, font ROM, or other firmware data from the
+  ChipCard VW-200. The system API is reimplemented from observed
+  behaviour/documentation, not copied from IBM code.
+- No user programs (.psa files). Programs are loaded by the user
+  from their own TF card; each program remains the copyright of
+  its own author.
+
+Build-time dependencies (not bundled)
+-------------------------------------
+- M5Unified and M5GFX (M5Stack), MIT License.
+- Arduino-ESP32 core (Espressif): LGPL-2.1-or-later for the Arduino
+  layer, Apache-2.0 for ESP-IDF components. If you distribute a
+  compiled binary, the LGPL obligations for the Arduino core parts
+  apply (provide or offer the corresponding source of those parts;
+  linking against the unmodified core as usual in Arduino builds is
+  the standard practice).
+
+Trademarks
+----------
+"IBM", "ChipCard" and "VW-200" are trademarks of their respective
+owners. They are used here only to identify the emulated hardware.
+This project is not affiliated with or endorsed by IBM or M5Stack.
