@@ -30,7 +30,9 @@ and upload. Put `.psa` files on a FAT32 TF card (root or
 
 - ChipRouge alpha5 (`VWROUGE.PSA`) — host-verified identical LCD/SRAM
   state to the embedded-image build at five checkpoints
+  https://www.asahi-net.or.jp/~qx5k-iskw/chipcard/index.html
 - EAT MAN Ver 2.20 (`VWEAT220.PSA`) — title, start, movement, scoring
+  https://www.asahi-net.or.jp/~qx5k-iskw/chipcard/index.html
 
 Program files are not distributed with this project; use your own
 copies. Only run programs you have the right to use.
