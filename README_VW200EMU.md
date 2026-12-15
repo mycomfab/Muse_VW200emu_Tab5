@@ -1,4 +1,4 @@
-# VW-200 Emulator for M5Stack Tab5
+# VW-200 Psudo-Emulator for M5Stack Tab5
 
 IBM ChipCard VW-200 のユーザープログラム（`.psa` ファイル、Motorola
 S-record テキスト）を M5Stack Tab5 上で実行するエミュレータもどきです。
