@@ -1,7 +1,7 @@
 # VW-200 Emulator for M5Stack Tab5
 
 IBM ChipCard VW-200 のユーザープログラム（`.psa` ファイル、Motorola
-S-record テキスト）を M5Stack Tab5 上で実行するエミュレータです。
+S-record テキスト）を M5Stack Tab5 上で実行するエミュレータもどきです。
 S1C88 CPU コアと VW-200 マシン（システム API の HLE 再実装）を
 スクラッチで実装しています。IBM の ROM / BIOS / フォント ROM データは
 一切含みません（フォントは Noto Sans CJK から生成した代替品です。
@@ -47,8 +47,10 @@ S1C88 CPU コアと VW-200 マシン（システム API の HLE 再実装）を
 
 - ChipRouge α5（VWROUGE.PSA）: タイトル〜名前入力〜フロア生成〜移動〜
   メニューまで、埋め込み版と LCD/SRAM ハッシュ一致で検証済み。
+  https://www.asahi-net.or.jp/~qx5k-iskw/chipcard/index.html
 - EAT MAN Ver 2.2（VWEAT220.PSA）: タイトル〜OK で開始〜方向キーで移動・
   スコア加算までホスト上で検証済み。
+  https://www.asahi-net.or.jp/~qx5k-iskw/chipcard/index.html
 - システム API は HLE 再実装のため、未実装 API を使うプログラムや
   ハードウェア直接アクセス（LCD コントローラ直叩き等）に強く依存する
   プログラムは動かない場合があります。
